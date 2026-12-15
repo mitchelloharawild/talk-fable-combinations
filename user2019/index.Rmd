@@ -1,8 +1,14 @@
 ---
 title: "fable::useR2019"
 subtitle: "Flexible futures for fable functionality"
+pagetitle: "Flexible futures for fable functionality"
 author: "Mitchell O'Hara-Wild"
-date: '11/06/2019'
+date: 2019-06-11
+citation:
+  event-title: "useR! 2019"
+  event-place: "Toulouse, France"
+slides-hub:
+  slug: user2019
 output:
   xaringan::moon_reader:
     chakra: ./libs/remark-latest.min.js
