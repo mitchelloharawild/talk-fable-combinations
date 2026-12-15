@@ -1,8 +1,15 @@
 ---
 title: "fable::amazon_berlin"
 subtitle: "Flexible futures for fable functionality"
+pagetitle: "fable and the tidyverts"
 author: "Mitchell O'Hara-Wild"
 date: '25/05/2019'
+citation:
+  event-title: "Amazon Berlin"
+  event-place: "Berlin, Germany"
+  genre: "Seminar"
+slides-hub:
+  slug: amazon-berlin2019
 output:
   xaringan::moon_reader:
     chakra: ./libs/remark-latest.min.js
