@@ -1,8 +1,15 @@
 ---
 title: "fable::booking_amsterdam"
 subtitle: "Flexible futures for fable functionality"
+pagetitle: "fable and the tidyverts"
 author: "Mitchell O'Hara-Wild"
-date: '27/05/2019'
+date: 2019-06-27
+citation:
+  event-title: "Booking.com Amsterdam"
+  event-place: "Amsterdam, Netherlands"
+  genre: "Seminar"
+slides-hub:
+  slug: fable-booking2019
 output:
   xaringan::moon_reader:
     chakra: ./libs/remark-latest.min.js
