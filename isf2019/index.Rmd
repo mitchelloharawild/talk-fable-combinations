@@ -1,8 +1,14 @@
 ---
 title: "fable::ISF2019"
 subtitle: "Flexible futures for fable functionality"
+pagetitle: "Flexible futures for fable functionality"
 author: "Mitchell O'Hara-Wild"
-date: '12/05/2019'
+date: 2019-05-19
+citation:
+  event-title: "ISF 2019"
+  event-place: "Thessaloniki, Greece"
+slides-hub:
+  slug: isf2019
 output:
   xaringan::moon_reader:
     chakra: ./libs/remark-latest.min.js
