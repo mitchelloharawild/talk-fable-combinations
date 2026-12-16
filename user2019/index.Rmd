@@ -7,7 +7,8 @@ date: 2019-06-11
 citation:
   event-title: "useR! 2019"
   event-place: "Toulouse, France"
-slides-hub:
+hub:
+  repo: mitchelloharawild/slides
   slug: user2019
 output:
   xaringan::moon_reader:

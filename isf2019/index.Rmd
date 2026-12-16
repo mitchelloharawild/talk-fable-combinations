@@ -7,7 +7,8 @@ date: 2019-05-19
 citation:
   event-title: "ISF 2019"
   event-place: "Thessaloniki, Greece"
-slides-hub:
+hub:
+  repo: mitchelloharawild/slides
   slug: isf2019
 output:
   xaringan::moon_reader:
